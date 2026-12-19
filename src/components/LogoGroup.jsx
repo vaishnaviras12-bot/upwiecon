@@ -50,7 +50,7 @@ export default function LogoGroup({ compact = false }) {
       {/* Center Title & Institutional Information */}
       <div className="flex flex-col items-center justify-center text-center px-1 sm:px-2 md:px-3">
         <h1 className="font-display text-lg sm:text-2xl md:text-3xl lg:text-4xl font-extrabold tracking-tight text-[#002855] leading-tight">
-          IEEE UPWIECON 2027
+          3rd IEEE UPWIECON 2027
         </h1>
         <div className="mt-0.5 sm:mt-1 space-y-0.5 text-center">
           <p className="text-[9.5px] sm:text-xs md:text-[13px] lg:text-sm font-semibold text-[#002855]/90 tracking-normal sm:tracking-wide">
