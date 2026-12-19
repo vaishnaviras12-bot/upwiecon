@@ -141,7 +141,7 @@ export const venue = {
 }
 
 export const footerContact = {
-  email: 'Krishnachandra.Mishra@gmail.com',
+  email: 'upwiecon@wit.ac.in',
   phones: ['+91 97204 01816'],
 }
 

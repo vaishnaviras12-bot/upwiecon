@@ -7,7 +7,7 @@ export const kcMishraContact = {
   ieeeRole: 'IEEE Chair, Student Activities Committee (SAC), IEEE Uttar Pradesh Section',
   phone: '97204 01816',
   phoneTel: '+919720401816',
-  email: 'Krishnachandra.Mishra@gmail.com',
+  email: 'upwiecon@wit.ac.in',
 }
 
 export const chairContacts = [
